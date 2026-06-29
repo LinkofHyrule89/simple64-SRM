@@ -1,5 +1,5 @@
 # What this fork is!
-This is a fork of Simple64, it's only goal is to add srm file support for transfer paks as the emulator is lighter weight than updated and actively maintained gopher64. If you want a new emulator go there!
+This is a fork of Simple64, it's only goal is to add srm file support for transfer paks as the emulator is lighter weight than updated and actively maintained gopher64. If you want a new emulator go there! You will not find support here.
 
 Link to Gopher64
 https://github.com/gopher64/gopher64
@@ -12,13 +12,11 @@ https://discord.gg/tsR3RtYynZ
 
 # Downloads
 
-#### Windows: **https://github.com/simple64/simple64/releases**
+#### Windows: 
 
-#### Linux: **https://flathub.org/apps/details/io.github.simple64.simple64**
+#### Linux:
 
-#### Mac OS: No releases currently, requires a maintainer.
-
-# Wiki
+# Original Wiki
 
 **https://github.com/simple64/simple64/wiki**
 
