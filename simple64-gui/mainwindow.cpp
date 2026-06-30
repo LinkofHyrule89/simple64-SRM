@@ -101,7 +101,7 @@ void MainWindow::updateGB(Ui::MainWindow *ui)
     connect(fileSelect2, &QAction::triggered, [=]()
             {
         QString filename = QFileDialog::getOpenFileName(this,
-            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram)"));
+            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram *.srm)"));
         if (!filename.isNull()) {
             settings->setValue("Player1GBRAM", filename);
             QString current = filename;
@@ -140,7 +140,7 @@ void MainWindow::updateGB(Ui::MainWindow *ui)
     connect(fileSelect2, &QAction::triggered, [=]()
             {
         QString filename = QFileDialog::getOpenFileName(this,
-            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram)"));
+            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram *.srm)"));
         if (!filename.isNull()) {
             settings->setValue("Player2GBRAM", filename);
             QString current = filename;
@@ -179,7 +179,7 @@ void MainWindow::updateGB(Ui::MainWindow *ui)
     connect(fileSelect2, &QAction::triggered, [=]()
             {
         QString filename = QFileDialog::getOpenFileName(this,
-            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram)"));
+            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram *.srm)"));
         if (!filename.isNull()) {
             settings->setValue("Player3GBRAM", filename);
             QString current = filename;
@@ -218,7 +218,7 @@ void MainWindow::updateGB(Ui::MainWindow *ui)
     connect(fileSelect2, &QAction::triggered, [=]()
             {
         QString filename = QFileDialog::getOpenFileName(this,
-            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram)"));
+            tr("GB RAM File"), NULL, tr("GB SAV Files (*.sav *.ram *.srm)"));
         if (!filename.isNull()) {
             settings->setValue("Player4GBRAM", filename);
             QString current = filename;
